@@ -38,7 +38,7 @@ body {
         }
         section {
             box-sizing: border-box;
-            background-color: rgb(255, 255, 255);
+            background-color: #E8EEFF;
             padding:10px;
             display:flex;
             flex-direction: row;
@@ -48,25 +48,56 @@ body {
         }
         .question {
             box-sizing: border-box;
-            background-color: rgb(255, 255, 255);
-            color:#0F172A;
-            border: #CBD5E1 5px solid;
+            background-color: #1C3BC0;
+            color:#ffffff;
+            border: #CBD5E1 2px solid;
             border-radius: 20px;
             padding: 20px;
             text-align: center;
          
         }
-        .lesson {
-            background-color: #EFF6FF;
-            color: #1E3A8A;
-            border:#a9c4ff79 5px outset;
+        .circlecolumn {
+            
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            height: 10px;
+
+        }   
+        .circle {
+            width: 10px;
+            height: 10px;
+            background-color: navy;
+            border: 2px solid;;
+            border-color: white ;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+
+
+        }
+        .circleconnecter {
+            width: 2px;
+            height: 20px;
+            background-color: white;
+            margin-left: 5px;
+
+
+        }
+
+        .lessonlist {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+
+            background-color: navy;
+            color: #c6d2fb;
+            border:#a9c4ff79 2px outset;
             border-radius: 20px;
             padding: 20px;
             text-align: center;
             max-width: 300px;
-           
-
-        }    
+        }
 
         p {
             background-color: rgb(255, 255, 255);
