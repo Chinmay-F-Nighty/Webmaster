@@ -13,6 +13,16 @@ body {
         border-radius: 20px;
          
     }
+    header .logo {
+        background-image: url("Images/wlogo.png");
+        background-size:300px;
+        background-repeat: no-repeat;
+        display: inline-block;
+        height: 80px;
+        text-indent: -9999px;
+        width:100px;
+        height:100px;
+    }
     nav {
         display: flex;
         justify-content: flex-end;
